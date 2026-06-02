@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated artifacts (reproduce by running the notebooks / scripts)
+data/rides_clean.csv
+monthly_demand.png
